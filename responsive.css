@@ -1,0 +1,92 @@
+/* --- Samsung Galaxy M20 aur baki mobile screens ke liye media query --- */
+@media screen and (max-width: 520px) {
+    
+    /* Puri screen ki outer settings ko mobile ke hisab se set karne ke liye */
+    body {
+        padding: 15px; /* Mobile screen ke sides me thodi khali jagah (gap) dene ke liye */
+        background-color: #f5f5f5; /* Pure webpage ka background soft light gray karne ke liye */
+        font-family: Arial, sans-serif; /* Padhne me aasan aur clean font text lagane ke liye */
+    }
+
+    /* Main Container Box jiske andar todo list ka saara content band hai */
+    div {
+        width: 100%; /* Mobile screen ki poori width lene ke liye (taki content bahar na nikle) */
+        box-sizing: border-box; /* Padding aur border ko width ke andar hi ginn-ne ke liye (taki box screen se bada na ho) */
+        min-height: auto; /* Desktop ki 400px fix height ko hatakar content ke mutabik auto-adjust karne ke liye */
+        padding-bottom: 25px; /* Main box ke sabse niche thodi khali jagah dene ke liye */
+        border: 1px solid #ddd; /* Purani dark border ki jagah ek patli aur soft light border dene ke liye */
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Box ke piche halki si modern parchayi (shadow) dene ke liye */
+        background-color: #ffffff; /* Purane gray background ko badal kar ekdam clean white karne ke liye */
+    }
+
+    /* Top Heading (Todo List Title) */
+    h2 {
+        font-size: 22px; /* Text ka size chote phone ke mutabik thoda barabar karne ke liye */
+        padding: 15px 0; /* Heading text ke upar aur niche achi khali jagah (padding) dene ke liye */
+        background-color: #333; /* Heading ke piche ek elegant dark gray/black background dene ke liye */
+        color: #a3ff1a; /* Dark background par chamakta hua neon green text color dikhane ke liye */
+        margin-bottom: 20px; /* Heading ke niche jo input field hai, usse gap banane ke liye */
+        border-radius: 8px 8px 0 0; /* Sirf upar ke dono corners ko rounded (gool) karne ke liye */
+    }
+
+    /* Input Field jahan text type karte hain */
+    input {
+        width: 85%; /* Dono sides me barabar modern space (margins) chone ke liye width kam ki */
+        line-height: 45px; /* Input text box ki height ko mobile ke mutabik thoda set karne ke liye */
+        font-size: 16px; /* 16px size se mobile browser typing ke waqt keyboard khulne par automatic page zoom nahi karega */
+        border: 1px solid #ccc; /* Border ko thoda light gray aur saaf karne ke liye */
+        border-radius: 8px; /* Corners ko smooth aur modern rounded shape dene ke liye */
+        margin-bottom: 15px; /* Input box ke niche jo Add button hai, usse gap banane ke liye */
+        box-sizing: border-box; /* Input ki padding ko width ke andar rakhne ke liye taki box faile na */
+        padding: 0 10px; /* Box ke andar jahan se text shuru hota hai wahan thodi right-left jagah dene ke liye */
+    }
+
+    /* Add Task Button (Gol Button) */
+    #add {
+        width: 70px; /* Button ki chaudai mobile ke liye perfect set karne ke liye */
+        height: 70px; /* Button ki unchai chaudai ke barabar rakhne ke liye (taki gol dikhe) */
+        font-size: 14px; /* Text ka size thoda chota karne ke liye taki button ke andar fit aaye */
+        font-weight: bold; /* Text ko thoda mota aur bold dikhane ke liye */
+        border-radius: 50%; /* Purane 60% se oval ho raha tha, 50% se perfect round circle banega */
+        margin-bottom: 20px; /* Button ke niche jo tasks ki list shuru hogi, usse gap banane ke liye */
+        box-shadow: 0 4px 10px rgba(150, 220, 65, 0.4); /* Green button ke niche ek soft glowing effect dene ke liye */
+        transition: transform 0.1s ease; /* Click karne wale dabe hue animation ko smooth karne ke liye time set kiya */
+    }
+    
+    /* Button par click karte waqt ka effect */
+    #add:active {
+        transform: scale(0.95); /* Touch ya click karte hi button halka sa andar dabe ga (premium feel) */
+    }
+
+    /* List Container (ol - ordered list) */
+    ol {
+        width: 85%; /* List ko main box ke center me alignment dene ke liye width set ki */
+        padding-left: 20px; /* Numbers (1, 2, 3) ko left side se proper space dene ke liye padding */
+        box-sizing: border-box; /* List ko border limit ke andar rakhne ke liye */
+    }
+
+    /* List Items (Har ek single Task row) */
+    li {
+        font-size: 16px; /* Task text ka size mobile par aasani se padhne layak karne ke liye */
+        color: #2c3e50; /* Eyes ko chubhne wale green rang se badal kar premium dark blue-gray karne ke liye */
+        margin-bottom: 12px; /* Ek task se dusre task ke beech me gap (doori) rakhne ke liye */
+        display: flex; /* Flexbox activate kiya taki text aur delete button ko aamne-saamne align kiya ja sake */
+        justify-content: space-between; /* Task ka text bilkul left me aur Delete button bilkul right me automatic fit ho jayenge */
+        align-items: center; /* Text aur button ko upar-niche se bilkul ek barabar line me rakhne ke liye */
+        border-bottom: 1px solid #eee; /* Har ek single task row ke niche ek patli light line khinchne ke liye */
+        padding-bottom: 8px; /* Niche wali patli line aur task ke text me thoda gap dene ke liye */
+    }
+
+    /* Tasks ke right side me dikhne wala Delete Button */
+    button.delete {
+        margin-left: 0; /* Flexbox space-between use ho rha hai isliye extra margin ki zaroorat nahi thi use zero kiya */
+        padding: 6px 12px; /* Button ko thoda chouda karne ke liye taki finger se easily touch ho sake */
+        font-size: 13px; /* Button ke andar wale 'Delete' text ko fit rakhne ke liye size thoda chota kiya */
+        background-color: #ff4d4d; /* Purane jhatak red se badal kar ekdam premium light soft red color karne ke liye */
+        border: none; /* Default gandi browser border lines ko hatakar clean look dene ke liye */
+        color: white; /* Button ke andar ke text color ko safed rakhne ke liye */
+        border-radius: 5px; /* Delete button ke corners ko halka sa smooth curve dene ke liye */
+        font-weight: normal; /* Text ko normal rakhne ke liye (desktop style se overwrite karne ke liye) */
+    }
+    
+}
